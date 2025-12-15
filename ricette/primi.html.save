@@ -1,0 +1,25 @@
+<a href="index.html">home</a>
+<h1> Questi sono i primi tipici meneghini </h1>
+<img src= "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2NIaQbjSPKIwzSw9YXCTukVXuj61ITTo7lMK2bSovNw&s=10" alt= "Risotto alla milanese" width= "350">
+<html lang="it">
+<head>
+ <meta charset="UTF-8">
+ <title>Risotto alla milanese - Ricetta lombarda(Milano)</title>
+<head>
+<body>
+  <h1>Risotto alla milanese</h1>
+
+  <h2>Ingredienti (per 4 persone)</h2>
+  <ul>
+    <li>320 g di Riso Carnaroli</li>
+    <li>0,3 g di Zafferano</li>
+    <li>50 g di Midollo</li>
+    <li>40 g di Burro</li>
+    <li>50 g di Vino Bianco</li>
+    <li>Sale fino q.b.</li>
+    <li>epe nero q.b.</li>
+</ul>
+
+<h2>Procedimento</h2>
+<ol>
+ 	<li>
